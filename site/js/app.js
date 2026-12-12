@@ -577,7 +577,7 @@ $$('.eyebrow').forEach(el => { if (el.closest('.hero')) return; const w = el.que
   tl.from(el, { opacity: 0, x: -14 * sx, duration: .6, ease: TRAIL }, 0); });
 $$('.head__p').forEach(el => gsap.from(el, { y: 22, opacity: 0, duration: .9, ease: TRAIL, delay: .15, scrollTrigger: once(el, 'top 90%') }));
 
-const FX = ({ off: 0, soft: .45 })[localStorage.getItem('labFx')] ?? 1;
+const FX = ({ off: 0, soft: .45 })[(() => { try { return localStorage.getItem('labFx'); } catch (e) { return null; } })()] ?? 1;
 if (FX) {
 /* section transitions: zoom in, parallax, cards that grow to full width */
 gsap.to('.hero__film', { yPercent: 24 * FX, scale: 1 + .2 * FX, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: .6 } });
