@@ -1,4 +1,4 @@
-/* Explore Al Hamra. Vanilla JS + GSAP. Content lives in data.js (window.SITE). */
+/* Oman with Ahmed. Vanilla JS + GSAP. Content lives in data.js (window.SITE). */
 (() => {
 const D = window.SITE;
 const $ = id => document.getElementById(id);
@@ -56,14 +56,18 @@ en:{nO:"Oman trips",oK:"Private trips with Ahmed",oH:"Trips around <em>Oman</em>
  ["Are meals included?","Rooms are room-only. You can add breakfast and dinner for OMR {meal} per person, per night."],
  ["Do I need a 4x4?","Not to reach the hut or the guesthouse. Some mountain roads, like Bilad Sayt, need a 4x4; ask us and we'll advise."],
  ["When is the best time to visit?","October to April is cool and clear. Jebel Shams can be cold at night in winter, so bring a warm layer."],
- ["Can you arrange a guide?","Yes. Every activity on this page is guided. Add one to your booking or ask for a custom plan."]],
+ ["Can you arrange a guide?","Yes. Every activity on this page is guided. Add one to your booking or ask for a custom plan."],
+ ["Where are the hut and the guesthouse?","Both are in Misfat Al Abriyeen, a mountain village about 8 km from Al Hamra town in Ad Dakhiliyah, Oman. Each has a Google Maps link at the bottom of this page."],
+ ["How much does a night cost?","Almuzon Hut is OMR {hut} per night for up to 6 guests. A room at Bait Baityn is OMR {room} per night. Breakfast and dinner are OMR {meal} per person, per night."],
+ ["How long is the Balcony Walk (W6) on Jebel Shams?","About 8 km there and back, from Al Khitaym to the abandoned village of As Sab, in 3 to 4 hours. Some stretches are narrow and exposed."],
+ ["Do you run trips around Oman?","Yes. Ahmed runs private 5- or 6-day trips: Muscat, the coast and Wadi Shab, Sur, the sands at Bidiyah, Nizwa, then Al Hamra and Jebel Shams. Up to 3 guests per car; you book your own accommodation."]],
  bH:"Book your <em>stay</em>",bP:"Choose your dates and extras. Your request opens in WhatsApp, ready to send, and we reply with confirmation.",
  fStay:"Stay",fIn:"Check-in",fOut:"Check-out",fG:"Guests",fPh:"Mobile number",fAct:"Activity (optional)",none:"No activity",
  meal:"Add breakfast and dinner (OMR {meal} / person / night)",mealY:"Breakfast and dinner: yes",fN:"Notes",est:"Stay & meals estimate",fSend:"Send on WhatsApp",
  optC:"Almuzon Hut (OMR {hut} / night)",optI:"Bait Baityn (OMR {room} / room / night)",
  nights:n=>`${n} night${n===1?'':'s'}`,errD:"Check-out must be after check-in.",errP:"Please enter a valid mobile number.",
  ok:"Your request is ready. Press the button to send it to us on WhatsApp.",actL:"Activity",
- ft1:"A private hut and a heritage guesthouse in Al Hamra, Ad Dakhiliyah, Sultanate of Oman.",mapC:"Hut on Google Maps",mapI:"Guesthouse on Google Maps",
+ ft1:"A private hut and a heritage guesthouse in Al Hamra, Ad Dakhiliyah, Sultanate of Oman.",madeBy:"This website was made by",mapC:"Hut on Google Maps",mapI:"Guesthouse on Google Maps",
  names:{cabin:"Almuzon Hut",inn:"Bait Baityn"},cats:{all:"All",nat:"Nature",her:"Heritage",adv:"Adventure",food:"Food and souqs"},
  albums:{villages:'Villages & terraces',mountains:'Mountains & wadis',rides:'Cycling & horse riding',camping:'Camping',stays:'Stays'},btn:"العربية"},
 ar:{nO:"رحلات عُمان",oK:"رحلات خاصة مع أحمد",oH:"رحلات حول <em>عُمان</em>",
@@ -96,14 +100,18 @@ ar:{nO:"رحلات عُمان",oK:"رحلات خاصة مع أحمد",oH:"رحل
  ["هل الوجبات مشمولة؟","السعر للإقامة فقط. يمكنك إضافة الفطور والعشاء بـ {meal} ر.ع للشخص في الليلة."],
  ["هل أحتاج سيارة دفع رباعي؟","ليس للوصول إلى الكوخ أو النزل. بعض الطرق الجبلية مثل بلد سيت تحتاجها، اسألنا وننصحك."],
  ["ما أفضل وقت للزيارة؟","من أكتوبر إلى أبريل الجو معتدل وصافٍ. جبل شمس بارد في ليالي الشتاء، فاحمل ملابس دافئة."],
- ["هل توفرون مرشدًا؟","نعم، كل الأنشطة في هذه الصفحة مع مرشد. أضف نشاطًا لحجزك أو اطلب برنامجًا خاصًا."]],
+ ["هل توفرون مرشدًا؟","نعم، كل الأنشطة في هذه الصفحة مع مرشد. أضف نشاطًا لحجزك أو اطلب برنامجًا خاصًا."],
+ ["أين يقع الكوخ والنزل؟","كلاهما في مسفاة العبريين، قرية جبلية على بعد نحو ٨ كم من مدينة الحمراء في محافظة الداخلية بسلطنة عُمان. تجد رابط خرائط جوجل لكل منهما أسفل هذه الصفحة."],
+ ["كم سعر الليلة؟","كوخ المزن بسعر {hut} ر.ع لليلة ويتسع حتى 6 ضيوف. والغرفة في نزل بيت البيتين بسعر {room} ر.ع لليلة. الفطور والعشاء {meal} ر.ع للشخص في الليلة."],
+ ["كم طول ممشى الشرفة W6 في جبل شمس؟","نحو ٨ كم ذهابًا وإيابًا، من الخطيم إلى قرية الساب المهجورة، في ٣ إلى ٤ ساعات. بعض أجزائه ضيقة ومكشوفة."],
+ ["هل تنظمون رحلات حول عُمان؟","نعم. ينظم أحمد رحلات خاصة لمدة ٥ أو ٦ أيام: مسقط، والساحل ووادي شاب، وصور، ورمال بدية، ونزوى، ثم الحمراء وجبل شمس. حتى ٣ ضيوف في السيارة، وتحجز إقامتك بنفسك."]],
  bH:"احجز <em>إقامتك</em>",bP:"اختر التواريخ والإضافات. يُفتح طلبك في واتساب جاهزًا للإرسال، ونرد عليك بالتأكيد.",
  fStay:"الإقامة",fIn:"تاريخ الوصول",fOut:"تاريخ المغادرة",fG:"عدد الضيوف",fPh:"رقم الجوال",fAct:"النشاط (اختياري)",none:"بدون نشاط",
  meal:"أضف الفطور والعشاء ({meal} ر.ع للشخص في الليلة)",mealY:"الفطور والعشاء: نعم",fN:"ملاحظات",est:"تقدير الإقامة والوجبات",fSend:"أرسل عبر واتساب",
  optC:"كوخ المزن ({hut} ر.ع لليلة)",optI:"بيت البيتين ({room} ر.ع للغرفة لليلة)",
  nights:n=>n===1?'ليلة واحدة':n===2?'ليلتان':`${n} ${n<=10?'ليالٍ':'ليلة'}`,errD:"تاريخ المغادرة يجب أن يكون بعد تاريخ الوصول.",errP:"أدخل رقم جوال صحيح.",
  ok:"طلبك جاهز. اضغط الزر لإرساله لنا عبر واتساب.",actL:"النشاط",
- ft1:"كوخ خاص ونزل تراثي في ولاية الحمراء، محافظة الداخلية، سلطنة عُمان.",mapC:"الكوخ على خرائط جوجل",mapI:"النزل على خرائط جوجل",
+ ft1:"كوخ خاص ونزل تراثي في ولاية الحمراء، محافظة الداخلية، سلطنة عُمان.",madeBy:"صمّم هذا الموقع",mapC:"الكوخ على خرائط جوجل",mapI:"النزل على خرائط جوجل",
  names:{cabin:"كوخ المزن",inn:"نزل بيت البيتين"},cats:{all:"الكل",nat:"طبيعة",her:"تراث",adv:"مغامرة",food:"أكل وتسوق"},
  albums:{villages:'القرى والمدرجات',mountains:'الجبال والأودية',rides:'الدراجات والخيول',camping:'التخييم',stays:'الإقامات'},btn:"English"}};
 const t = T[L];
@@ -114,7 +122,7 @@ const num = n => n.toLocaleString('en-US');
 /* ---------- static copy + contact ---------- */
 $$('[data-t]').forEach(el => { const v = t[el.dataset.t]; if (v != null) el.innerHTML = fill(v); });
 $('lang').textContent = t.btn;
-$('lang').addEventListener('click', () => { try { localStorage.setItem('lang', L === 'en' ? 'ar' : 'en'); } catch (e) {} location.reload(); });
+$('lang').addEventListener('click', () => { try { localStorage.setItem('lang', L === 'en' ? 'ar' : 'en'); } catch (e) {} location.href = (L === 'en' ? 'ar/' : './') + location.hash; });
 const c = D.contact;
 $$('.x-wa').forEach(a => a.href = 'https://wa.me/' + WA);
 $$('.x-ig').forEach(a => a.href = 'https://www.instagram.com/' + encodeURIComponent(c.instagram) + '/');
@@ -135,7 +143,7 @@ const LO = Math.min(...ALT), HI = Math.max(...ALT), two = n => String(n).padStar
 const altLabel = a => `${a.alt === HI ? '' : '~'}${num(a.alt)} ${t.m}`;
 
 $('tourList').innerHTML = A.map(a => `<li class="peak${a.i ? '' : ' is-on'}" data-i="${a.i}">
-  <img class="peak__img" src="${PM(P(a.photo))}" alt="" loading="lazy">
+  <img class="peak__img" src="${PM(P(a.photo))}" alt="${esc(a.name)}" loading="lazy">
   <button class="peak__open" type="button" aria-expanded="${!a.i}" aria-controls="pk${a.i}" aria-label="${esc(a.name)}"><span class="peak__tab" aria-hidden="true">${esc(a.name)}</span></button>
   <span class="peak__n" aria-hidden="true">${two(a.i + 1)}</span>
   <div class="peak__body" id="pk${a.i}"><div class="peak__meta"><span class="alt">${altLabel(a)}</span>${a.dur ? `<span>${esc(a.dur)}</span>` : ''}${a.lvl ? `<span>${esc(a.lvl)}</span>` : ''}${a.price ? `<span>${esc(a.price)}</span>` : ''}${a.feat ? `<span class="feat">${t.feat}</span>` : ''}</div>
@@ -350,7 +358,7 @@ const PPH = { 'Al Hamra date farms': '1442', 'Misfat Al Abriyeen': '2512', 'Wadi
 const PSTAND = new Set(['Al Hoota Cave', 'Nizwa Fort and Souq', 'Jabrin Castle', 'Bilad Sayt and Wadi Bani Awf']);
 const PBAN = new Set(['Bilad Sayt and Wadi Bani Awf']);
 $('placeList').innerHTML = PL.map(p => { const ph = PPH[p.name_en];
-  return `<li class="place${ph ? ' place--photo' : ''}${PBAN.has(p.name_en) ? ' place--banner' : ''}" data-cat="${esc(p.category)}"${PSTAND.has(p.name_en) ? ' data-standin' : ''}>${ph ? `<img class="place__img" src="${PM(`img/${ph}.webp`)}"${PHONE && HAS_M.has(ph) ? ` srcset="img/${ph}-s.webp 540w, img/${ph}-m.webp 720w" sizes="calc(50vw - 24px)"` : ''} alt="" loading="lazy">` : ''}
+  return `<li class="place${ph ? ' place--photo' : ''}${PBAN.has(p.name_en) ? ' place--banner' : ''}" data-cat="${esc(p.category)}"${PSTAND.has(p.name_en) ? ' data-standin' : ''}>${ph ? `<img class="place__img" src="${PM(`img/${ph}.webp`)}"${PHONE && HAS_M.has(ph) ? ` srcset="img/${ph}-s.webp 540w, img/${ph}-m.webp 720w" sizes="calc(50vw - 24px)"` : ''} alt="${PSTAND.has(p.name_en) ? '' : esc(p['name_' + L])}" loading="lazy">` : ''}
   <div class="place__top"><div class="place__km"><b>${p.km}</b><small>${t.km.toUpperCase()}</small></div><span class="cat">${t.cats[p.category] || ''}</span>${PHONE ? `<button type="button" class="place__open" aria-label="${esc(p['name_'+L])}">+</button>` : ''}</div>
   <h3>${esc(p['name_'+L])}</h3><p>${esc(p['desc_'+L])}</p>
   <p class="tip"><i class="way" aria-hidden="true"></i><span>${esc(p['tip_'+L])}</span></p></li>`; }).join('');
@@ -418,7 +426,7 @@ const swapGal = () => { const gal = $('gal');
 };
 $('albums').addEventListener('click', e => { const b = e.target.closest('[data-album]'); if (!b || b.dataset.album === album) return;
   album = b.dataset.album; $$('#albums .chip').forEach(x => x.setAttribute('aria-pressed', x === b)); swapGal(); });
-$('vids').innerHTML = (D.videos || []).map((v, i) => `<button class="vid" type="button" data-v="${i}"><img src="${P(v.poster, true)}" alt="" loading="lazy"><i></i><span>${esc(v[L])}</span></button>`).join('');
+$('vids').innerHTML = (D.videos || []).map((v, i) => `<button class="vid" type="button" data-v="${i}"><img src="${P(v.poster, true)}" alt="${esc(v[L] || '')}" loading="lazy"><i></i><span>${esc(v[L])}</span></button>`).join('');
 const lb = $('lb'), lbImg = $('lbImg'), lbVid = $('lbVid');
 const openLb = () => { try { lb.showModal(); } catch (e) { lb.setAttribute('open', ''); } };
 const lbIn = (el, dir = 0) => { if (window.gsap && !reduce) gsap.fromTo(el, { xPercent: dir * 8, opacity: 0, scale: dir ? .97 : .86 }, { xPercent: 0, opacity: 1, scale: 1, duration: dir ? .45 : .6, ease: 'power3.out', overwrite: true }); };
@@ -451,7 +459,7 @@ lb.addEventListener('keydown', e => { if (lbVid.hidden) { if (e.key === 'ArrowRi
 
 /* ---------- FAQ ---------- */
 $('qa').innerHTML = t.qa.map(([q, a], i) => `<details${i === 0 ? ' open' : ''}><summary>${q}</summary><p>${fill(a)}</p></details>`).join('');
-{ const fc = $('faqCap'), cap = note('img/field/1499.webp'); if (fc && cap) fc.textContent = cap; }
+{ const fc = $('faqCap'), cap = note('img/field/1499.webp'); if (fc && cap) { fc.textContent = cap; const fi = document.querySelector('.faq__pic img'); if (fi) fi.alt = cap; } }
 
 $$('#qa details').forEach(d => { const s = d.querySelector('summary'), p = d.querySelector('p'); let next;
   /* The page is re-measured at the tap, in the layout the box will end in, so nothing is re-measured where the motion

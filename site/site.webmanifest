@@ -1,0 +1,13 @@
+{
+  "name": "Oman with Ahmed",
+  "short_name": "Oman with Ahmed",
+  "description": "Local guide, tours and stays in Al Hamra and Misfat Al Abriyeen, Oman.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#f7c61b",
+  "theme_color": "#3f6dbe",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
