@@ -2,7 +2,7 @@
 
 The website for Ahmed, a local guide in Al Hamra and Misfat Al Abriyeen, Oman: tours, trips around Oman and two stays, in English and Arabic. Formerly "Explore Al Hamra".
 
-Live: https://juanius-ahos.github.io/Oman-with-ahmed/ (English) and `/ar/` (Arabic). Every push to `main` publishes it through GitHub Actions (`.github/workflows/pages.yml`).
+Live: https://omanwithahmed.com/ (English) and https://omanwithahmed.com/ar/ (Arabic). DNS is at Dynadot. Every push to `main` publishes it through GitHub Actions (`.github/workflows/pages.yml`).
 
 ## Run it
 
@@ -26,7 +26,7 @@ Change content in `site/` only; the build picks it up.
 
 ## Custom domain (omanwithahmed.com)
 
-The site's address in every tag comes from one place. To switch to the domain once it is registered:
+Done on 12 December 2026. The site's address in every tag comes from `site/CNAME`. For reference, the steps were:
 
 1. At the registrar, add DNS records: four `A` records for `@` to 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, and a `CNAME` for `www` to `juanius-ahos.github.io`.
 2. Create `site/CNAME` containing `omanwithahmed.com`, commit and push. The build then uses https://omanwithahmed.com/ everywhere.
