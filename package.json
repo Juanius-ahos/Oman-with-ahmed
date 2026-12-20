@@ -1,0 +1,1 @@
+{"name": "oman-with-ahmed", "private": true, "scripts": {"build": "node tools/build.js"}}
